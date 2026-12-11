@@ -8,3 +8,6 @@ langchainhub
 langchain-openai
 langchain-google-genai==0.0.11
 rich >= 13.7.0
+bs4
+readability-lxml
+trafilatura
