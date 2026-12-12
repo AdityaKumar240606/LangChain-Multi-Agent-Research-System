@@ -1,3 +1,5 @@
-from src.tools.tools import web_search,scrape_url
-output = web_search.invoke("What is the capital of France?")
-print(output)
+from src.pipelines.pipeline import run_reseach_pipeline
+
+
+topic = "Impact of AI on job market in 2026" 
+run_reseach_pipeline(topic)
